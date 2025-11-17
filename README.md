@@ -1,0 +1,1 @@
+SIS or Stats Isekai Simulator is a concept whose goal is to achieve thousands of in-game content, worlds, locations, shops, effects, items, actions, and more. this is done by overusing the text-based and idle genres and adding a bit of spice to the mix
