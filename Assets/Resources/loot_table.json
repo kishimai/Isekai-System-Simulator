@@ -1,0 +1,7 @@
+{
+  "lootTables": [
+    { "id": "goblin_loot", "entries": [ {"itemId": "hp_potion","weight": 60}, {"itemId": "sword_1","weight": 10} ] },
+    { "id": "ruins_loot", "entries": [ {"itemId": "amulet_1","weight": 30}, {"itemId": "hp_potion","weight": 70} ] },
+    { "id": "legend_loot", "entries": [ {"itemId": "amulet_1","weight": 50}, {"itemId": "sword_1","weight": 50} ] }
+  ]
+}

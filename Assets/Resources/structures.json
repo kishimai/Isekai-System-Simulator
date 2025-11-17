@@ -1,0 +1,44 @@
+{
+  "structures": [
+    {
+      "id": "GoblinCamp",
+      "displayName": "Goblin Camp",
+      "rarity": 50,
+      "colorHex": "#7FFF00",
+      "description": "A small encampment of goblins.",
+      "behavior": "SpawnEnemy",
+      "lootTableId": "goblin_loot",
+      "spawnRate": 0.8
+    },
+    {
+      "id": "AbandonedAltar",
+      "displayName": "Abandoned Altar",
+      "rarity": 20,
+      "colorHex": "#8A2BE2",
+      "description": "An old altar. May boost magic.",
+      "behavior": "Heal",
+      "healAmount": 30,
+      "spawnRate": 0.1
+    },
+    {
+      "id": "RareRuins",
+      "displayName": "Rare Ruins",
+      "rarity": 10,
+      "colorHex": "#FFD700",
+      "description": "A rare, valuable ruin.",
+      "behavior": "Loot",
+      "lootTableId": "ruins_loot",
+      "spawnRate": 0.3
+    },
+    {
+      "id": "LegendaryHall",
+      "displayName": "Legendary Hall",
+      "rarity": 5,
+      "colorHex": "#00FFFF",
+      "description": "A legendary structure of great power.",
+      "behavior": "LegendaryEvent",
+      "lootTableId": "legend_loot",
+      "spawnRate": 0.05
+    }
+  ]
+}

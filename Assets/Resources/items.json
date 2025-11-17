@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "id": "hp_potion", "name": "Small HP Potion", "type": "consumable", "value": 50, "description": "Restore 50 HP."},
+    { "id": "sword_1", "name": "Rusty Sword", "type": "weapon", "atk": 5, "description": "A beginner's sword."},
+    { "id": "amulet_1", "name": "Amulet of Perception", "type": "accessory", "bonusPerception": 2, "description": "Boosts perception slightly."}
+  ]
+}
